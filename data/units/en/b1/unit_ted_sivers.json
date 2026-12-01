@@ -1,0 +1,688 @@
+{
+  "id": "en-b1-ted-sivers",
+  "title": "TED: Derek Sivers — How to start a movement",
+  "lang": "en",
+  "level": "b1",
+  "voice": "en-GB-RyanNeural",
+  "video": {
+    "youtube": "gxFt1BZiMTw",
+    "title": "Derek Sivers' TED Talk: How to Start a Movement",
+    "captions": "data/captions/en/b1/ted_sivers.en.vtt",
+    "captionsCredit": "Субтитры: автосубтитры YouTube (скачаны через DownSub), пунктуация и регистр расставлены вручную"
+  },
+  "source": {
+    "title": "Derek Sivers: How to start a movement (TED)",
+    "url": "https://www.youtube.com/watch?v=gxFt1BZiMTw"
+  },
+  "text": [
+    {
+      "id": "t1",
+      "target": "In this short TED talk, Derek Sivers shows a video of a shirtless man dancing alone. He says that we can watch a whole movement happen, from start to finish, in under three minutes.",
+      "ru": "В этом коротком выступлении на TED Дерек Сиверс показывает видео, где полуголый мужчина танцует в одиночестве. Он говорит, что мы можем увидеть, как возникает целое движение, от начала до конца, меньше чем за три минуты.",
+      "audio": "audio/en/b1/unit_ted_sivers/t1.mp3"
+    },
+    {
+      "id": "t2",
+      "target": "A leader needs the guts to stand out and be ridiculed. But what he is doing is easy to follow. Then the first follower arrives, and his role is crucial: he shows everyone else how to follow.",
+      "ru": "Лидеру нужна смелость выделиться и стать посмешищем. Но то, что он делает, легко повторить. Затем появляется первый последователь, и его роль решающая: он показывает всем остальным, как следовать.",
+      "audio": "audio/en/b1/unit_ted_sivers/t2.mp3"
+    },
+    {
+      "id": "t3",
+      "target": "The leader embraces the first follower as an equal. Now it is not about the leader any more; it is about “them”, plural. Sivers says that the first follower is an underestimated form of leadership, because it also takes guts to stand out. The first follower transforms a lone nut into a leader.",
+      "ru": "Лидер принимает первого последователя как равного. Теперь речь уже не о лидере, а о «них», во множественном числе. Сиверс говорит, что первый последователь — недооценённая форма лидерства, ведь выделиться нужно и ему. Первый последователь превращает чудака-одиночку в лидера.",
+      "audio": "audio/en/b1/unit_ted_sivers/t3.mp3"
+    },
+    {
+      "id": "t4",
+      "target": "Then a second follower joins. Three is a crowd, and a crowd is news. That is why a movement must be public: we should show not only the leader but also the followers, because new followers copy the followers, not the leader.",
+      "ru": "Затем присоединяется второй последователь. Трое — это толпа, а толпа — это новость. Поэтому движение должно быть публичным: нужно показывать не только лидера, но и последователей, ведь новые люди копируют последователей, а не лидера.",
+      "audio": "audio/en/b1/unit_ted_sivers/t4.mp3"
+    },
+    {
+      "id": "t5",
+      "target": "Soon more people arrive, and the group gets momentum. This is the tipping point. As more people join in, it becomes less risky. Those who were sitting on the fence now have no reason to wait, and they want to be part of the in-crowd before it is too late.",
+      "ru": "Вскоре приходят ещё люди, и у группы появляется импульс. Это переломный момент. Чем больше людей присоединяется, тем меньше риск. У тех, кто сидел на заборе, теперь нет причин ждать, и они хотят оказаться в «своей компании», пока не поздно.",
+      "audio": "audio/en/b1/unit_ted_sivers/t5.mp3"
+    },
+    {
+      "id": "t6",
+      "target": "The first lesson is for the lone nut: nurture your first few followers as equals, so that it is clearly about the movement and not about you.",
+      "ru": "Первый урок — для чудака-одиночки: заботьтесь о своих первых последователях как о равных, чтобы было ясно, что дело в движении, а не в вас.",
+      "audio": "audio/en/b1/unit_ted_sivers/t6.mp3"
+    },
+    {
+      "id": "t7",
+      "target": "The biggest lesson is that leadership is over-glorified. The shirtless man gets all the credit, but it was the first follower who made him a leader. So if you care about starting a movement, have the courage to follow. When you find a lone nut doing something great, have the guts to be the first one to join in.",
+      "ru": "Главный урок: лидерство переоценено. Всю славу получает полуголый танцор, но лидером его сделал первый последователь. Так что, если вам важно запустить движение, наберитесь смелости следовать. Когда найдёте чудака, делающего что-то великое, найдите в себе смелость первым присоединиться.",
+      "audio": "audio/en/b1/unit_ted_sivers/t7.mp3"
+    }
+  ],
+  "words": [
+    {
+      "id": "w1",
+      "target": "lone nut",
+      "ru": "чудак-одиночка",
+      "transcript": "[ləʊn nʌt]",
+      "definition": "a person who does something unusual or strange completely alone",
+      "distractorLetters": "o e u",
+      "audio": "audio/en/b1/unit_ted_sivers/w1.mp3"
+    },
+    {
+      "id": "w2",
+      "target": "follower",
+      "ru": "последователь",
+      "transcript": "[ˈfɒləʊə]",
+      "definition": "a person who joins someone and copies what they do",
+      "distractorLetters": "a t s",
+      "audio": "audio/en/b1/unit_ted_sivers/w2.mp3"
+    },
+    {
+      "id": "w3",
+      "target": "crucial",
+      "ru": "решающий, важнейший",
+      "transcript": "[ˈkruːʃəl]",
+      "definition": "extremely important, because everything depends on it",
+      "distractorLetters": "o t n",
+      "audio": "audio/en/b1/unit_ted_sivers/w3.mp3"
+    },
+    {
+      "id": "w4",
+      "target": "embrace",
+      "ru": "принять; обнять",
+      "transcript": "[ɪmˈbreɪs]",
+      "definition": "to accept someone or something warmly; to hold someone in your arms",
+      "distractorLetters": "o t u",
+      "audio": "audio/en/b1/unit_ted_sivers/w4.mp3"
+    },
+    {
+      "id": "w5",
+      "target": "equal",
+      "ru": "равный",
+      "transcript": "[ˈiːkwəl]",
+      "definition": "having the same value, rights or status as someone else",
+      "distractorLetters": "o r s",
+      "audio": "audio/en/b1/unit_ted_sivers/w5.mp3"
+    },
+    {
+      "id": "w6",
+      "target": "underestimated",
+      "ru": "недооценённый",
+      "transcript": "[ˌʌndərˈestɪmeɪtɪd]",
+      "definition": "thought to be less important or valuable than it really is",
+      "distractorLetters": "o l s",
+      "audio": "audio/en/b1/unit_ted_sivers/w6.mp3"
+    },
+    {
+      "id": "w7",
+      "target": "guts",
+      "ru": "смелость, храбрость",
+      "transcript": "[ɡʌts]",
+      "definition": "the courage to do something difficult or frightening",
+      "distractorLetters": "e r l",
+      "audio": "audio/en/b1/unit_ted_sivers/w7.mp3"
+    },
+    {
+      "id": "w8",
+      "target": "ridicule",
+      "ru": "высмеивать",
+      "transcript": "[ˈrɪdɪkjuːl]",
+      "definition": "to make fun of someone in an unkind way",
+      "distractorLetters": "a o t",
+      "audio": "audio/en/b1/unit_ted_sivers/w8.mp3"
+    },
+    {
+      "id": "w9",
+      "target": "crowd",
+      "ru": "толпа",
+      "transcript": "[kraʊd]",
+      "definition": "a large group of people in one place",
+      "distractorLetters": "e t s",
+      "audio": "audio/en/b1/unit_ted_sivers/w9.mp3"
+    },
+    {
+      "id": "w10",
+      "target": "emulate",
+      "ru": "подражать, копировать",
+      "transcript": "[ˈemjʊleɪt]",
+      "definition": "to copy someone because you admire them",
+      "distractorLetters": "o r i",
+      "audio": "audio/en/b1/unit_ted_sivers/w10.mp3"
+    },
+    {
+      "id": "w11",
+      "target": "momentum",
+      "ru": "импульс, набранный ход",
+      "transcript": "[məˈmentəm]",
+      "definition": "the speed and force that something gets as it keeps developing",
+      "distractorLetters": "a i r",
+      "audio": "audio/en/b1/unit_ted_sivers/w11.mp3"
+    },
+    {
+      "id": "w12",
+      "target": "tipping point",
+      "ru": "переломный момент",
+      "transcript": "[ˈtɪpɪŋ pɔɪnt]",
+      "definition": "the moment when a small change suddenly causes a big, unstoppable effect",
+      "distractorLetters": "a e s",
+      "audio": "audio/en/b1/unit_ted_sivers/w12.mp3"
+    },
+    {
+      "id": "w13",
+      "target": "sit on the fence",
+      "ru": "занимать выжидательную позицию",
+      "transcript": "[sɪt ɒn ðə fens]",
+      "definition": "to avoid deciding or choosing between two sides",
+      "distractorLetters": "a u r",
+      "audio": "audio/en/b1/unit_ted_sivers/w13.mp3"
+    },
+    {
+      "id": "w14",
+      "target": "in-crowd",
+      "ru": "«своя компания», избранный круг",
+      "transcript": "[ˈɪn kraʊd]",
+      "definition": "a fashionable group of people who feel special and exclusive",
+      "distractorLetters": "a e s",
+      "audio": "audio/en/b1/unit_ted_sivers/w14.mp3"
+    },
+    {
+      "id": "w15",
+      "target": "nurture",
+      "ru": "заботливо растить, поддерживать",
+      "transcript": "[ˈnɜːtʃə]",
+      "definition": "to take care of someone or something and help it to grow",
+      "distractorLetters": "o a i",
+      "audio": "audio/en/b1/unit_ted_sivers/w15.mp3"
+    },
+    {
+      "id": "w16",
+      "target": "glorify",
+      "ru": "прославлять, возвеличивать",
+      "transcript": "[ˈɡlɔːrɪfaɪ]",
+      "definition": "to make something seem more important or better than it really is",
+      "distractorLetters": "a e t",
+      "audio": "audio/en/b1/unit_ted_sivers/w16.mp3"
+    },
+    {
+      "id": "w17",
+      "target": "credit",
+      "ru": "признание, заслуга",
+      "transcript": "[ˈkredɪt]",
+      "definition": "praise or recognition for something you have done",
+      "distractorLetters": "a o u",
+      "audio": "audio/en/b1/unit_ted_sivers/w17.mp3"
+    },
+    {
+      "id": "w18",
+      "target": "courage",
+      "ru": "смелость, мужество",
+      "transcript": "[ˈkʌrɪdʒ]",
+      "definition": "the ability to do something frightening without giving up",
+      "distractorLetters": "o i l",
+      "audio": "audio/en/b1/unit_ted_sivers/w18.mp3"
+    },
+    {
+      "id": "w19",
+      "target": "dissect",
+      "ru": "разбирать по частям",
+      "transcript": "[daɪˈsekt]",
+      "definition": "to study something carefully by looking at each of its parts",
+      "distractorLetters": "a o r",
+      "audio": "audio/en/b1/unit_ted_sivers/w19.mp3"
+    },
+    {
+      "id": "w20",
+      "target": "ineffective",
+      "ru": "неэффективный",
+      "transcript": "[ˌɪnɪˈfektɪv]",
+      "definition": "not producing the result you want",
+      "distractorLetters": "o a r",
+      "audio": "audio/en/b1/unit_ted_sivers/w20.mp3"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Three is a crowd, and a crowd is news.",
+      "ru": "Трое — это толпа, а толпа — это новость.",
+      "distractorWords": [
+        "two",
+        "group"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s1.mp3"
+    },
+    {
+      "id": "s2",
+      "target": "A movement must be public.",
+      "ru": "Движение должно быть публичным.",
+      "distractorWords": [
+        "secret",
+        "should"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s2.mp3"
+    },
+    {
+      "id": "s3",
+      "target": "New followers copy the followers, not the leader.",
+      "ru": "Новые последователи копируют последователей, а не лидера.",
+      "distractorWords": [
+        "ignore",
+        "leaders"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s3.mp3"
+    },
+    {
+      "id": "s4",
+      "target": "The leader embraces him as an equal.",
+      "ru": "Лидер принимает его как равного.",
+      "distractorWords": [
+        "she",
+        "enemy"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s4.mp3"
+    },
+    {
+      "id": "s5",
+      "target": "The first follower is an underestimated form of leadership.",
+      "ru": "Первый последователь — недооценённая форма лидерства.",
+      "distractorWords": [
+        "last",
+        "overestimated"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s5.mp3"
+    },
+    {
+      "id": "s6",
+      "target": "It takes guts to stand out like that.",
+      "ru": "Нужна смелость, чтобы так выделяться.",
+      "distractorWords": [
+        "sit",
+        "fear"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s6.mp3"
+    },
+    {
+      "id": "s7",
+      "target": "As more people join in, it is less risky.",
+      "ru": "Чем больше людей присоединяется, тем меньше риск.",
+      "distractorWords": [
+        "fewer",
+        "most"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s7.mp3"
+    },
+    {
+      "id": "s8",
+      "target": "This is the tipping point.",
+      "ru": "Это переломный момент.",
+      "distractorWords": [
+        "starting",
+        "moment"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s8.mp3"
+    },
+    {
+      "id": "s9",
+      "target": "Those on the fence have no reason not to join.",
+      "ru": "У тех, кто сомневался, больше нет причин не присоединяться.",
+      "distractorWords": [
+        "wall",
+        "every"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s9.mp3"
+    },
+    {
+      "id": "s10",
+      "target": "They will be part of the in-crowd if they hurry.",
+      "ru": "Они станут частью «своей компании», если поторопятся.",
+      "distractorWords": [
+        "after",
+        "late"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s10.mp3"
+    },
+    {
+      "id": "s11",
+      "target": "The biggest lesson is that leadership is over-glorified.",
+      "ru": "Главный урок в том, что лидерство переоценено.",
+      "distractorWords": [
+        "smallest",
+        "underrated"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s11.mp3"
+    },
+    {
+      "id": "s12",
+      "target": "Have the courage to follow and show others how to follow.",
+      "ru": "Найдите смелость следовать и показывайте другим, как следовать.",
+      "distractorWords": [
+        "lead",
+        "tell"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s12.mp3"
+    },
+    {
+      "id": "s13",
+      "target": "Nurture your first followers as equals.",
+      "ru": "Заботьтесь о своих первых последователях как о равных.",
+      "distractorWords": [
+        "lonely",
+        "enemies"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s13.mp3"
+    },
+    {
+      "id": "s14",
+      "target": "The first follower transformed the lone nut into a leader.",
+      "ru": "Первый последователь превратил чудака-одиночку в лидера.",
+      "distractorWords": [
+        "crowd",
+        "second"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s14.mp3"
+    },
+    {
+      "id": "s15",
+      "target": "Have the guts to be the first one to join in.",
+      "ru": "Найдите смелость первым присоединиться.",
+      "distractorWords": [
+        "last",
+        "leave"
+      ],
+      "audio": "audio/en/b1/unit_ted_sivers/s15.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What does a leader need in order to start a movement?",
+      "ru": "Что нужно лидеру, чтобы начать движение?",
+      "answer": "The guts to stand out and be ridiculed",
+      "options": [
+        "A big team of friends",
+        "Permission from the crowd",
+        "A lot of money",
+        "The guts to stand out and be ridiculed"
+      ],
+      "ref": "t2",
+      "audio": "audio/en/b1/unit_ted_sivers/q1.mp3"
+    },
+    {
+      "id": "q2",
+      "question": "What is the crucial role of the first follower?",
+      "ru": "В чём решающая роль первого последователя?",
+      "answer": "To show everyone else how to follow",
+      "options": [
+        "To show everyone else how to follow",
+        "To laugh at the leader",
+        "To film the leader",
+        "To lead the movement alone"
+      ],
+      "ref": "t2",
+      "audio": "audio/en/b1/unit_ted_sivers/q2.mp3"
+    },
+    {
+      "id": "q3",
+      "question": "How does the leader treat the first follower?",
+      "ru": "Как лидер относится к первому последователю?",
+      "answer": "As an equal",
+      "options": [
+        "As an equal",
+        "As a servant",
+        "As a rival",
+        "As a stranger"
+      ],
+      "ref": "t3",
+      "audio": "audio/en/b1/unit_ted_sivers/q3.mp3"
+    },
+    {
+      "id": "q4",
+      "question": "What does Sivers say about the first follower?",
+      "ru": "Что Сиверс говорит о первом последователе?",
+      "answer": "He is an underestimated form of leadership",
+      "options": [
+        "He is not important",
+        "He is more famous than the leader",
+        "He is an underestimated form of leadership",
+        "He is a weak person"
+      ],
+      "ref": "t3",
+      "audio": "audio/en/b1/unit_ted_sivers/q4.mp3"
+    },
+    {
+      "id": "q5",
+      "question": "What does the first follower turn the lone nut into?",
+      "ru": "Во что первый последователь превращает чудака-одиночку?",
+      "answer": "A leader",
+      "options": [
+        "A joke",
+        "A news story",
+        "A crowd",
+        "A leader"
+      ],
+      "ref": "t3",
+      "audio": "audio/en/b1/unit_ted_sivers/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "question": "According to Sivers, how many people make a crowd?",
+      "ru": "Сколько людей, по Сиверсу, составляют толпу?",
+      "answer": "Three",
+      "options": [
+        "Five",
+        "Two",
+        "Three",
+        "Ten"
+      ],
+      "ref": "t4",
+      "audio": "audio/en/b1/unit_ted_sivers/q6.mp3"
+    },
+    {
+      "id": "q7",
+      "question": "Why must a movement be public?",
+      "ru": "Почему движение должно быть публичным?",
+      "answer": "New followers copy the other followers",
+      "options": [
+        "It is cheaper that way",
+        "The leader wants fame",
+        "New followers copy the other followers",
+        "Nobody follows in private"
+      ],
+      "ref": "t4",
+      "audio": "audio/en/b1/unit_ted_sivers/q7.mp3"
+    },
+    {
+      "id": "q8",
+      "question": "What happens at the tipping point?",
+      "ru": "Что происходит в переломный момент?",
+      "answer": "The group gets momentum and becomes a movement",
+      "options": [
+        "The group gets momentum and becomes a movement",
+        "The crowd goes home",
+        "The leader leaves",
+        "Everybody stops dancing"
+      ],
+      "ref": "t5",
+      "audio": "audio/en/b1/unit_ted_sivers/q8.mp3"
+    },
+    {
+      "id": "q9",
+      "question": "Why do people who were sitting on the fence finally join?",
+      "ru": "Почему те, кто сомневался, наконец присоединяются?",
+      "answer": "It is less risky and they want to be in the in-crowd",
+      "options": [
+        "The leader asks them to",
+        "It is less risky and they want to be in the in-crowd",
+        "They are afraid of the leader",
+        "They are paid to join"
+      ],
+      "ref": "t5",
+      "audio": "audio/en/b1/unit_ted_sivers/q9.mp3"
+    },
+    {
+      "id": "q10",
+      "question": "What should a lone nut remember?",
+      "ru": "О чём должен помнить чудак-одиночка?",
+      "answer": "To nurture the first followers as equals",
+      "options": [
+        "To take all the credit",
+        "To dance alone for longer",
+        "To nurture the first followers as equals",
+        "To hide from the crowd"
+      ],
+      "ref": "t6",
+      "audio": "audio/en/b1/unit_ted_sivers/q10.mp3"
+    },
+    {
+      "id": "q11",
+      "question": "What is the biggest lesson of the talk?",
+      "ru": "Какой главный урок выступления?",
+      "answer": "Leadership is over-glorified",
+      "options": [
+        "Crowds are dangerous",
+        "Leadership is over-glorified",
+        "Everybody should be a leader",
+        "Followers are not needed"
+      ],
+      "ref": "t7",
+      "audio": "audio/en/b1/unit_ted_sivers/q11.mp3"
+    },
+    {
+      "id": "q12",
+      "question": "What should you do when you find a lone nut doing something great?",
+      "ru": "Что делать, если вы нашли чудака, делающего что-то великое?",
+      "answer": "Be the first one to stand up and join in",
+      "options": [
+        "Start your own movement alone",
+        "Wait until a crowd forms",
+        "Be the first one to stand up and join in",
+        "Tell him to stop"
+      ],
+      "ref": "t7",
+      "audio": "audio/en/b1/unit_ted_sivers/q12.mp3"
+    }
+  ],
+  "colors": [
+    {
+      "color": "limeGreen",
+      "words": [
+        "is",
+        "are",
+        "be",
+        "have",
+        "has",
+        "need",
+        "needs",
+        "show",
+        "shows",
+        "follow",
+        "join",
+        "stand",
+        "embraces",
+        "takes",
+        "transformed",
+        "nurture",
+        "copy",
+        "hurry",
+        "will",
+        "must",
+        "get",
+        "gets",
+        "Have",
+        "join in"
+      ]
+    },
+    {
+      "color": "orangeRed",
+      "words": [
+        "He",
+        "he",
+        "him",
+        "They",
+        "they",
+        "Those",
+        "It",
+        "This",
+        "Three",
+        "your",
+        "their"
+      ]
+    },
+    {
+      "color": "dodgerBlue",
+      "words": [
+        "first",
+        "new",
+        "public",
+        "biggest",
+        "less",
+        "risky",
+        "underestimated",
+        "over-glorified",
+        "lone",
+        "more",
+        "equal",
+        "equals",
+        "great"
+      ]
+    },
+    {
+      "color": "gold",
+      "words": [
+        "a",
+        "an",
+        "the",
+        "The",
+        "A",
+        "not",
+        "no",
+        "and",
+        "but",
+        "as",
+        "of",
+        "to",
+        "if",
+        "on",
+        "that",
+        "New",
+        "than"
+      ]
+    },
+    {
+      "color": "chocolate",
+      "words": [
+        "now",
+        "like",
+        "out",
+        "more",
+        "too",
+        "as"
+      ]
+    },
+    {
+      "color": "darkOrchid",
+      "words": [
+        "crowd",
+        "news",
+        "movement",
+        "followers",
+        "follower",
+        "leader",
+        "leadership",
+        "guts",
+        "courage",
+        "nut",
+        "momentum",
+        "point",
+        "fence",
+        "reason",
+        "part",
+        "in-crowd",
+        "lesson",
+        "form",
+        "people",
+        "one"
+      ]
+    }
+  ]
+}
