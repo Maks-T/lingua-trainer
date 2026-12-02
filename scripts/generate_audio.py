@@ -97,6 +97,19 @@ async def process_unit(unit_path: str):
             target_file = os.path.join(PUBLIC_DIR, audio_rel)
             await generate_speech(question, voice, target_file)
 
+    # 5. Словарь фраз (и примеры, если у них указан audio)
+    for item in unit.get("phrases", []):
+        phrase = item.get("target", "").replace("…", "").strip()
+        audio_rel = item.get("audio", "").strip()
+        if phrase and audio_rel:
+            target_file = os.path.join(PUBLIC_DIR, audio_rel)
+            await generate_speech(phrase, voice, target_file)
+        for example in item.get("examples", []):
+            ex_text = example.get("target", "").strip()
+            ex_audio = example.get("audio", "").strip()
+            if ex_text and ex_audio:
+                await generate_speech(ex_text, voice, os.path.join(PUBLIC_DIR, ex_audio))
+
     print(f"=== Урок '{title}' успешно озвучен ===\n")
 
 

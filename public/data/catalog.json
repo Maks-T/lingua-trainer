@@ -121,6 +121,12 @@
               "name": "TED: Derek Sivers — How to start a movement",
               "file": "data/units/en/b1/unit_ted_sivers.json",
               "description": "Выступление Дерека Сиверса: лидер, первый последователь и переломный момент движения. Лексика B1, видео-диктант по субтитрам."
+            },
+            {
+              "id": "en-b1-ted-godin",
+              "name": "TED: Seth Godin — How to get your ideas to spread",
+              "file": "data/units/en/b1/unit_ted_godin.json",
+              "description": "Выступление Сета Година: фиолетовая корова, «remarkable», отаку и почему «очень хорошо» — это скучно. Подробный пересказ, словарь сложных фраз с объяснениями, видео-диктант."
             }
           ]
         }

@@ -7,6 +7,7 @@ let unit = null;
 let isPlayingAll = false;
 let popover = null;
 let popoverTimer = null;
+let activeTab = 'text';
 
 function findWord(raw) {
   const clean = normalizeWord(raw);
@@ -108,12 +109,82 @@ function wrapWords(text) {
     .join('');
 }
 
+/** Словарь фраз урока: устойчивые выражения с объяснением, где и как их использовать. */
+function renderPhrases(phrases) {
+  return phrases
+    .map(
+      (p, index) => `
+    <article class="phrase-card" data-index="${index}" data-search="${escapeHtml(
+        [p.target, p.ru, p.definition, p.usage, ...(p.examples || []).map((e) => `${e.target} ${e.ru}`)].join(' ').toLowerCase()
+      )}">
+      <div class="phrase-head">
+        <button type="button" class="reader-play phrase-play" aria-label="Слушать фразу">${ICONS.play}</button>
+        <div>
+          <div class="phrase-target" lang="${escapeHtml(unit.lang)}">${escapeHtml(p.target)}</div>
+          ${p.ru ? `<div class="reader-ru phrase-ru">${escapeHtml(p.ru)}</div>` : ''}
+        </div>
+      </div>
+      ${p.definition ? `<p class="phrase-def" lang="${escapeHtml(unit.lang)}">${escapeHtml(p.definition)}</p>` : ''}
+      ${p.usage ? `<div class="phrase-usage"><span class="phrase-label">Когда и как использовать</span>${escapeHtml(p.usage)}</div>` : ''}
+      ${
+        p.examples?.length
+          ? `<ul class="phrase-examples">${p.examples
+              .map(
+                (ex, i) => `
+            <li class="phrase-example" data-example="${i}">
+              <button type="button" class="phrase-mini-play" aria-label="Слушать пример">${ICONS.play}</button>
+              <div>
+                <div lang="${escapeHtml(unit.lang)}">${escapeHtml(ex.target)}</div>
+                ${ex.ru ? `<div class="reader-ru">${escapeHtml(ex.ru)}</div>` : ''}
+              </div>
+            </li>`
+              )
+              .join('')}</ul>`
+          : ''
+      }
+      ${
+        p.quote
+          ? `<div class="phrase-quote">
+              <span class="phrase-label">В выступлении</span>
+              <q lang="${escapeHtml(unit.lang)}">${escapeHtml(p.quote)}</q>
+              ${p.ref ? `<button type="button" class="phrase-ref" data-ref="${escapeHtml(p.ref)}">к тексту →</button>` : ''}
+            </div>`
+          : ''
+      }
+    </article>`
+    )
+    .join('');
+}
+
+function switchTab(tab) {
+  activeTab = tab;
+  if (!container) return;
+  container.querySelectorAll('[data-reader-tab]').forEach((b) => b.classList.toggle('active', b.dataset.readerTab === tab));
+  container.querySelector('#reader-text-pane')?.toggleAttribute('hidden', tab !== 'text');
+  container.querySelector('#reader-phrases-pane')?.toggleAttribute('hidden', tab !== 'phrases');
+  container.querySelector('#reader-play-all')?.toggleAttribute('hidden', tab !== 'text');
+}
+
+function jumpToParagraph(ref) {
+  const index = (unit?.text || []).findIndex((t) => t.id === ref);
+  if (index === -1) return;
+  switchTab('text');
+  const row = container?.querySelectorAll('.reader-row')[index];
+  if (!row) return;
+  row.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  row.classList.remove('flash');
+  void row.offsetWidth;
+  row.classList.add('flash');
+}
+
 export function mountReader(target, unitData) {
   container = target;
   unit = unitData;
   isPlayingAll = false;
+  activeTab = 'text';
 
   const paragraphs = unit?.text || [];
+  const phrases = unit?.phrases || [];
   if (!paragraphs.length) {
     container.innerHTML = emptyState('📖', 'В этом уроке нет текста для чтения');
     return;
@@ -129,6 +200,16 @@ export function mountReader(target, unitData) {
           <button type="button" class="btn btn-primary btn-small" id="reader-play-all" style="min-width:0"></button>
         </div>
       </div>
+      ${
+        phrases.length
+          ? `<div class="segmented" role="tablist" aria-label="Раздел">
+              <button type="button" class="active" data-reader-tab="text">📝 ${escapeHtml(unit.textLabel || 'Текст')}</button>
+              <button type="button" data-reader-tab="phrases">📚 Словарь фраз · ${phrases.length}</button>
+            </div>`
+          : ''
+      }
+      <div id="reader-body">
+      <div id="reader-text-pane">
       <p class="muted">Нажмите на строку, чтобы прослушать её. Нажмите на слово — услышите произношение и увидите перевод (подчёркнуты слова из словаря урока).</p>
       <div class="reader-list" id="reader-list">
         ${paragraphs
@@ -143,6 +224,18 @@ export function mountReader(target, unitData) {
           </div>`
           )
           .join('')}
+      </div>
+      </div>
+      ${
+        phrases.length
+          ? `<div id="reader-phrases-pane" hidden>
+              <p class="muted">Сложные фразы и выражения из выступления: перевод, значение по-английски, когда и как их использовать, примеры. Нажмите ▶, чтобы прослушать.</p>
+              <input type="search" class="input-control phrase-search" id="phrase-search" placeholder="Поиск по фразам…" autocomplete="off">
+              <div class="phrase-list">${renderPhrases(phrases)}</div>
+              <p class="muted" id="phrase-empty" hidden>Ничего не найдено</p>
+            </div>`
+          : ''
+      }
       </div>
     </div>
   `;
@@ -166,8 +259,7 @@ export function mountReader(target, unitData) {
   });
 
   container.querySelector('#reader-toggle-ru').addEventListener('click', (e) => {
-    const list = container.querySelector('#reader-list');
-    const hidden = list.classList.toggle('hide-ru');
+    const hidden = container.querySelector('#reader-body').classList.toggle('hide-ru');
     e.currentTarget.textContent = hidden ? 'Показать перевод' : 'Скрыть перевод';
   });
 
@@ -182,6 +274,41 @@ export function mountReader(target, unitData) {
       audio.playSpeech(exact ? match.audio : '', null, null, word, unit.lang);
       showPopover(span, word, match);
     });
+  });
+
+  container.querySelectorAll('[data-reader-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (isPlayingAll) stopPlayback();
+      switchTab(btn.dataset.readerTab);
+    });
+  });
+
+  container.querySelectorAll('.phrase-card').forEach((card) => {
+    const phrase = phrases[Number(card.dataset.index)];
+    const play = (src, text, btn) => {
+      if (isPlayingAll) stopPlayback();
+      container.querySelectorAll('.phrase-card .playing').forEach((el) => el.classList.remove('playing'));
+      btn.classList.add('playing');
+      audio.playSpeech(src || '', null, () => btn.classList.remove('playing'), text, unit.lang);
+    };
+    const headBtn = card.querySelector('.phrase-play');
+    headBtn.addEventListener('click', () => play(phrase.audio, phrase.target.replace(/…/g, ''), headBtn));
+    card.querySelectorAll('.phrase-example').forEach((li) => {
+      const btn = li.querySelector('.phrase-mini-play');
+      btn.addEventListener('click', () => play(phrase.examples[Number(li.dataset.example)].audio, phrase.examples[Number(li.dataset.example)].target, btn));
+    });
+    card.querySelector('.phrase-ref')?.addEventListener('click', (e) => jumpToParagraph(e.currentTarget.dataset.ref));
+  });
+
+  container.querySelector('#phrase-search')?.addEventListener('input', (e) => {
+    const q = e.currentTarget.value.trim().toLowerCase();
+    let shown = 0;
+    container.querySelectorAll('.phrase-card').forEach((card) => {
+      const ok = !q || card.dataset.search.includes(q);
+      card.hidden = !ok;
+      if (ok) shown += 1;
+    });
+    container.querySelector('#phrase-empty').hidden = shown > 0;
   });
 
   window.addEventListener('scroll', hidePopover, { passive: true });

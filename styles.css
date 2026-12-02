@@ -1507,12 +1507,13 @@ kbd {
   margin-top: 2px;
 }
 
-.reader-list.hide-ru .reader-ru {
+.hide-ru .reader-ru {
   filter: blur(5px);
   transition: filter 0.2s;
 }
 
-.reader-list.hide-ru .reader-row:hover .reader-ru {
+.hide-ru .reader-row:hover .reader-ru,
+.hide-ru .phrase-card:hover .reader-ru {
   filter: none;
 }
 
@@ -1549,6 +1550,141 @@ kbd {
 .word-popover strong {
   display: block;
   font-size: 1rem;
+}
+
+.reader-row.flash {
+  animation: readerFlash 1.6s ease;
+}
+
+@keyframes readerFlash {
+  0%,
+  40% {
+    background: var(--warning-soft);
+    border-color: var(--warning);
+  }
+}
+
+/* Словарь фраз урока */
+.phrase-search {
+  width: 100%;
+  max-width: 420px;
+}
+
+.phrase-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.phrase-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.phrase-head {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.phrase-target {
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.phrase-ru {
+  margin-top: 0;
+}
+
+.phrase-def {
+  font-style: italic;
+  color: var(--text-2);
+  margin: 0;
+}
+
+.phrase-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  margin-bottom: 4px;
+}
+
+.phrase-usage {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--primary-soft);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.phrase-examples {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.phrase-example {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.phrase-mini-play {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.phrase-mini-play svg {
+  width: 11px;
+  height: 11px;
+  fill: currentColor;
+}
+
+.phrase-play.playing,
+.phrase-mini-play.playing {
+  background: var(--primary);
+  color: #fff;
+}
+
+.phrase-quote {
+  border-left: 3px solid var(--border-strong);
+  padding: 2px 0 2px 12px;
+  font-size: 0.92rem;
+  color: var(--text-2);
+}
+
+.phrase-quote q {
+  font-style: italic;
+}
+
+.phrase-ref {
+  margin-left: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.phrase-ref:hover {
+  text-decoration: underline;
 }
 
 /* =========================================================
