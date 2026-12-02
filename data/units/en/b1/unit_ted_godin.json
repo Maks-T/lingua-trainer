@@ -1,0 +1,1240 @@
+{
+  "id": "en-b1-ted-godin",
+  "title": "TED: Seth Godin — How to get your ideas to spread",
+  "lang": "en",
+  "level": "b1",
+  "voice": "en-GB-RyanNeural",
+  "video": {
+    "youtube": "xBIVlM435Zg",
+    "title": "Seth Godin: How to get your ideas to spread (TED 2003)",
+    "captions": "data/captions/en/b1/ted_godin.en.srt",
+    "captionsCredit": "Субтитры: TED (скачаны через DownSub)"
+  },
+  "source": {
+    "title": "Seth Godin: How to get your ideas to spread (TED)",
+    "url": "https://www.youtube.com/watch?v=xBIVlM435Zg"
+  },
+  "textLabel": "Пересказ",
+  "text": [
+    {
+      "id": "t1",
+      "target": "Seth Godin begins with a story about sliced bread. Otto Rohwedder invented it, and, like most inventors, he focused on the patent and on the machine. But for the first fifteen years nobody bought sliced bread, and nobody even knew about it. It became a success only when the company Wonder figured out how to spread the idea.",
+      "ru": "Сет Годин начинает с истории о нарезанном хлебе. Его изобрёл Отто Роведдер и, как большинство изобретателей, сосредоточился на патенте и на машине. Но первые пятнадцать лет нарезанный хлеб никто не покупал и даже не знал о нём. Успех пришёл, только когда компания Wonder придумала, как распространить эту идею.",
+      "audio": "audio/en/b1/unit_ted_godin/t1.mp3"
+    },
+    {
+      "id": "t2",
+      "target": "Godin's main point is that success is not about the patent or the factory; it is about whether you can get your idea to spread. This is true for everyone: a coffee shop owner, an intellectual, a businessperson or someone who flies hot air balloons. We live in a century of idea diffusion, and the people who can spread ideas win, whatever those ideas are. He uses business examples only because they are the easiest way to keep score.",
+      "ru": "Главная мысль Година: успех зависит не от патента и не от фабрики, а от того, сможете ли вы распространить свою идею. Это касается всех: владельца кофейни, интеллектуала, бизнесмена или того, кто летает на воздушных шарах. Мы живём в век распространения идей, и побеждают те, кто умеет их распространять, какими бы ни были эти идеи. Примеры из бизнеса он берёт лишь потому, что там проще всего вести счёт.",
+      "audio": "audio/en/b1/unit_ted_godin/t2.mp3"
+    },
+    {
+      "id": "t3",
+      "target": "For decades, ideas spread through what Godin calls the “TV-industrial complex”. You buy ads and interrupt people; that gets you distribution; distribution helps you sell more products; and you use the profit to buy more ads. It goes around and around. Many companies still dream that if they could only get onto the homepage of Google, everyone would pay attention and they would win.",
+      "ru": "Десятилетиями идеи распространялись через то, что Годин называет «телевизионно-промышленным комплексом». Вы покупаете рекламу и прерываете людей; это даёт вам дистрибуцию; дистрибуция помогает продавать больше; а прибыль идёт на новую рекламу. И так по кругу. Многие компании до сих пор мечтают: если бы только попасть на главную страницу Google, все бы обратили внимание, и мы бы победили.",
+      "audio": "audio/en/b1/unit_ted_godin/t3.mp3"
+    },
+    {
+      "id": "t4",
+      "target": "But this model has been cancelled: it no longer works the way it used to. One brand manager spent 100 million dollars in a year on TV commercials, magazine ads, spam and coupons for a pain reliever, and Godin ignored every single message. He doesn't have a pain reliever problem; he buys the same brand he always has. Meanwhile, companies keep shouting: there is a 180-page magazine about water, Coke Japan launches a new product every three weeks, and Arby's spends 85 million dollars on ads with a talking oven mitt.",
+      "ru": "Но эту модель «отменили»: она больше не работает так, как раньше. Один бренд-менеджер за год потратил 100 миллионов долларов на телерекламу, объявления в журналах, спам и купоны для обезболивающего, а Годин проигнорировал каждое сообщение. У него нет «проблемы с обезболивающим»: он покупает ту же марку, что и всегда. А компании продолжают кричать: выходит 180-страничный журнал о воде, Coke Japan выпускает новый продукт каждые три недели, а Arby's тратит 85 миллионов долларов на рекламу с говорящей прихваткой.",
+      "audio": "audio/en/b1/unit_ted_godin/t4.mp3"
+    },
+    {
+      "id": "t5",
+      "target": "The reason is simple. People who hear your idea, whether they shop at a supermarket, buy for the Defense Department or choose articles for a magazine, don't care about you at all. For them, the world revolves around themselves. They have way more choices than they used to and way less time, so the obvious thing to do is to ignore almost everything.",
+      "ru": "Причина проста. Людям, которые слышат вашу идею, — покупают ли они в супермаркете, закупают для Министерства обороны или отбирают статьи для журнала, — до вас нет никакого дела. Для них мир вращается вокруг них самих. У них гораздо больше выбора, чем раньше, и гораздо меньше времени, поэтому самое очевидное — игнорировать почти всё.",
+      "audio": "audio/en/b1/unit_ted_godin/t5.mp3"
+    },
+    {
+      "id": "t6",
+      "target": "Godin explains this with a cow. If you drive past a brown cow, you don't stop, because you have seen cows before: cows are invisible, cows are boring. But a purple cow you would notice, at least for a while, because if all cows were purple, you would get bored with them too. What decides which ideas get talked about, bought or built is whether they are remarkable. “Remarkable” doesn't just mean “neat”; it means “worth making a remark about”.",
+      "ru": "Годин объясняет это на примере коровы. Проезжая мимо бурой коровы, вы не останавливаетесь: коров вы уже видели, они незаметны и скучны. А фиолетовую корову вы бы заметили, по крайней мере на время: если бы все коровы были фиолетовыми, они бы тоже надоели. Что обсуждают, покупают и строят, решает одно: замечательна ли идея. «Remarkable» значит не просто «классный», а «достойный того, чтобы о нём сказали».",
+      "audio": "audio/en/b1/unit_ted_godin/t6.mp3"
+    },
+    {
+      "id": "t7",
+      "target": "Successful things are different, not average. Two of the hottest cars in America are a giant 55,000-dollar car and a tiny Mini, and the only thing they have in common is that they have nothing in common. One famous shop sells very expensive things in a blue box, another sells things as cheaply as possible; again, they are simply different. The best-selling DVD changes every week, because people notice what is new. Godin says that we are all in the fashion business now, whatever we do for a living.",
+      "ru": "Успешные вещи не средние, а другие. Две самые популярные машины в Америке — огромный автомобиль за 55 000 долларов и крошечный Mini, и общее у них только то, что у них нет ничего общего. Один знаменитый магазин продаёт очень дорогие вещи в голубой коробке, другой — вещи как можно дешевле; они тоже просто разные. Самый продаваемый DVD меняется каждую неделю, потому что люди замечают новое. Годин говорит, что теперь мы все в модном бизнесе, чем бы ни зарабатывали на жизнь.",
+      "audio": "audio/en/b1/unit_ted_godin/t7.mp3"
+    },
+    {
+      "id": "t8",
+      "target": "Being remarkable often means changing the product itself, not the advertising. One company sold a billion dollars' worth of Aeron chairs by turning an office chair from something the purchasing department bought into a status symbol. The Paris baker Lionel Poilâne made bread that didn't look like normal French bread. At first the French pooh-poohed it, but it was remarkable, so it spread from one person to another until it became the bread of the best restaurants in Paris.",
+      "ru": "Быть замечательным часто значит менять сам продукт, а не рекламу. Одна компания продала кресел Aeron на миллиард долларов, превратив офисное кресло из того, что покупает отдел закупок, в символ статуса. Парижский пекарь Лионель Пуалан пёк хлеб, не похожий на обычный французский. Сначала французы от него отмахивались, но хлеб был замечательным и передавался от человека к человеку, пока не стал хлебом лучших ресторанов Парижа.",
+      "audio": "audio/en/b1/unit_ted_godin/t8.mp3"
+    },
+    {
+      "id": "t9",
+      "target": "Old mass marketing made average products for average people: smooth out the edges, go for the center, that's the big market. Godin says we should stop marketing to the people in the middle of the curve, because they are really good at ignoring you. Instead, market to the people at the edge who are obsessed with something and really care. They will listen, because it is about them, and if you are lucky, they will tell their friends, and the idea will spread through the whole curve.",
+      "ru": "Старый массовый маркетинг делал средние продукты для средних людей: сгладить углы, целиться в центр, там большой рынок. Годин говорит, что пора перестать продавать людям из середины кривой: они прекрасно умеют вас игнорировать. Вместо этого обращайтесь к людям на краю, которые чем-то одержимы и кому не всё равно. Они выслушают, потому что речь о них, и, если повезёт, расскажут друзьям, и идея разойдётся по всей кривой.",
+      "audio": "audio/en/b1/unit_ted_godin/t9.mp3"
+    },
+    {
+      "id": "t10",
+      "target": "Godin calls this obsession “otaku”, a Japanese word for the desire that makes someone drive across Tokyo to try a new ramen place. If no group has an otaku for your idea, spreading it is almost impossible. You have to find a group that desperately cares, talk to them and make it easy for them to tell their friends. That is why there are lots of kinds of hot sauce but not many kinds of mustard: people are obsessed with hot sauce, but nobody is obsessed with mustard, so nobody tells their friends.",
+      "ru": "Эту одержимость Годин называет «отаку» — японским словом для страсти, которая заставляет человека ехать через весь Токио ради новой раменной. Если ни у одной группы нет отаку к вашей идее, распространить её почти невозможно. Нужно найти группу, которой это отчаянно важно, говорить с ней и сделать так, чтобы ей было легко рассказать друзьям. Поэтому острых соусов много, а видов горчицы мало: острым соусом люди одержимы, горчицей — никто, и о ней никто не рассказывает друзьям.",
+      "audio": "audio/en/b1/unit_ted_godin/t10.mp3"
+    },
+    {
+      "id": "t11",
+      "target": "He gives many examples. Krispy Kreme enters a city through its biggest fans. A 112-dollar yo-yo and the loudest car stereo in the world are made for enthusiasts. Steve Jobs's keynote is a two-hour commercial that 50,000 fans watch and then tell their friends about. Pearl Jam sells its albums only on its website, and every one makes a profit. Dutch Boy didn't just slap a new ad on its paint; it made a new can that people talked about. You don't have to be outrageous: you have to figure out what people really want and give it to them.",
+      "ru": "Примеров много. Krispy Kreme заходит в новый город через самых преданных фанатов. Йо-йо за 112 долларов и самая громкая автомагнитола в мире сделаны для энтузиастов. Презентация Стива Джобса — двухчасовая реклама, которую смотрят 50 000 фанатов, а потом рассказывают друзьям. Pearl Jam продаёт альбомы только на своём сайте, и каждый приносит прибыль. Dutch Boy не просто прилепила новую рекламу к краске, а сделала новую банку, о которой заговорили. Не нужно эпатировать: нужно понять, чего люди на самом деле хотят, и дать им это.",
+      "audio": "audio/en/b1/unit_ted_godin/t11.mp3"
+    },
+    {
+      "id": "t12",
+      "target": "He finishes with a few rules. First, design is free when you get to scale: people who make remarkable things usually put design to work for them. Second, the riskiest thing you can do now is be safe. Making average products for average people is risky; the safe thing is to be at the fringes and be remarkable. Third, being very good is one of the worst things you can do, because very good is boring and average, so nobody will notice it.",
+      "ru": "В конце он даёт несколько правил. Первое: дизайн бесплатен, когда вы выходите на масштаб; те, кто делает замечательные вещи, обычно заставляют дизайн работать на себя. Второе: самое рискованное сейчас — играть безопасно. Делать средние продукты для средних людей рискованно; безопасно — быть на краю и быть замечательным. Третье: быть «очень хорошим» — одно из худших решений, потому что «очень хорошо» — это скучно и средне, и этого никто не заметит.",
+      "audio": "audio/en/b1/unit_ted_godin/t12.mp3"
+    },
+    {
+      "id": "t13",
+      "target": "Then come his stories. Silk put its soy milk, which doesn't need a fridge, next to the real milk in the refrigerated section, and sales tripled, not because of advertising but because it was remarkable there. Jeff Koons made a 40-foot dog out of bushes in the middle of New York City; you don't have to like it, but it is remarkable. Frank Gehry designed one building that people came from all over the world to see, and it changed a whole city's economy. Now city councils everywhere ask: can we get Frank Gehry?",
+      "ru": "Затем идут его истории. Silk поставила свое соевое молоко, которому не нужен холодильник, рядом с настоящим молоком в холодильном отделе, и продажи утроились — не из-за рекламы, а потому что там оно было замечательным. Джефф Кунс сделал 12-метровую собаку из кустов в центре Нью-Йорка: она может не нравиться, но она замечательна. Фрэнк Гери спроектировал одно здание, посмотреть на которое ехали со всего мира, и оно изменило экономику целого города. Теперь городские советы повсюду спрашивают: а можно нам Фрэнка Гери?",
+      "audio": "audio/en/b1/unit_ted_godin/t13.mp3"
+    },
+    {
+      "id": "t14",
+      "target": "Godin's own failure was a record album in a remarkable new format, which he marketed to people with 20,000-dollar stereos. But people with 20,000-dollar stereos don't like new music. The lesson is to figure out who really cares: who will raise their hand and say “I want to hear what you're doing next”, and sell to them. His last example is Soap Lake, a tiny town in the middle of nowhere. Instead of building something safe, an artist wants to build a 55-foot lava lamp there. That is a purple cow, something worth noticing.",
+      "ru": "Собственный провал Година — музыкальный альбом в замечательном новом формате, который он продвигал людям со стереосистемами за 20 000 долларов. Но люди со стереосистемами за 20 000 долларов не любят новую музыку. Урок: понять, кому это действительно важно, кто поднимет руку и скажет: «Хочу услышать, что вы сделаете дальше», и продавать им. Последний пример — Соап-Лейк, крошечный городок у чёрта на куличках. Вместо чего-то безопасного художник хочет построить там лава-лампу высотой 17 метров. Вот это фиолетовая корова — то, что стоит заметить.",
+      "audio": "audio/en/b1/unit_ted_godin/t14.mp3"
+    }
+  ],
+  "words": [
+    {
+      "id": "w1",
+      "target": "spread",
+      "ru": "распространять(ся)",
+      "transcript": "[spred]",
+      "definition": "to move, or make something move, to more and more people or places",
+      "distractorLetters": "m k u",
+      "audio": "audio/en/b1/unit_ted_godin/w1.mp3"
+    },
+    {
+      "id": "w2",
+      "target": "diffusion",
+      "ru": "распространение, диффузия",
+      "transcript": "[dɪˈfjuːʒən]",
+      "definition": "the process of an idea or thing spreading widely among people",
+      "distractorLetters": "r k m",
+      "audio": "audio/en/b1/unit_ted_godin/w2.mp3"
+    },
+    {
+      "id": "w3",
+      "target": "patent",
+      "ru": "патент",
+      "transcript": "[ˈpeɪtənt]",
+      "definition": "the official right to be the only one who makes or sells an invention",
+      "distractorLetters": "s u r",
+      "audio": "audio/en/b1/unit_ted_godin/w3.mp3"
+    },
+    {
+      "id": "w4",
+      "target": "interrupt",
+      "ru": "прерывать, отвлекать",
+      "transcript": "[ˌɪntəˈrʌpt]",
+      "definition": "to stop someone while they are doing or saying something",
+      "distractorLetters": "s k l",
+      "audio": "audio/en/b1/unit_ted_godin/w4.mp3"
+    },
+    {
+      "id": "w5",
+      "target": "distribution",
+      "ru": "дистрибуция, сбыт",
+      "transcript": "[ˌdɪstrɪˈbjuːʃən]",
+      "definition": "the process of getting products to shops and customers",
+      "distractorLetters": "m l k",
+      "audio": "audio/en/b1/unit_ted_godin/w5.mp3"
+    },
+    {
+      "id": "w6",
+      "target": "profit",
+      "ru": "прибыль",
+      "transcript": "[ˈprɒfɪt]",
+      "definition": "money that you earn after you pay all your costs",
+      "distractorLetters": "m s l",
+      "audio": "audio/en/b1/unit_ted_godin/w6.mp3"
+    },
+    {
+      "id": "w7",
+      "target": "commercial",
+      "ru": "рекламный ролик",
+      "transcript": "[kəˈmɜːʃəl]",
+      "definition": "an advertisement on TV or on the radio",
+      "distractorLetters": "s k t",
+      "audio": "audio/en/b1/unit_ted_godin/w7.mp3"
+    },
+    {
+      "id": "w8",
+      "target": "consumer",
+      "ru": "потребитель",
+      "transcript": "[kənˈsjuːmə]",
+      "definition": "a person who buys or uses products and services",
+      "distractorLetters": "i t l",
+      "audio": "audio/en/b1/unit_ted_godin/w8.mp3"
+    },
+    {
+      "id": "w9",
+      "target": "ignore",
+      "ru": "игнорировать",
+      "transcript": "[ɪɡˈnɔː]",
+      "definition": "to pay no attention to someone or something",
+      "distractorLetters": "a m u",
+      "audio": "audio/en/b1/unit_ted_godin/w9.mp3"
+    },
+    {
+      "id": "w10",
+      "target": "invisible",
+      "ru": "невидимый, незаметный",
+      "transcript": "[ɪnˈvɪzəbəl]",
+      "definition": "impossible to see, or so ordinary that nobody notices it",
+      "distractorLetters": "m r a",
+      "audio": "audio/en/b1/unit_ted_godin/w10.mp3"
+    },
+    {
+      "id": "w11",
+      "target": "remarkable",
+      "ru": "замечательный, примечательный",
+      "transcript": "[rɪˈmɑːkəbəl]",
+      "definition": "unusual and worth talking about",
+      "distractorLetters": "d i o",
+      "audio": "audio/en/b1/unit_ted_godin/w11.mp3"
+    },
+    {
+      "id": "w12",
+      "target": "average",
+      "ru": "средний, заурядный",
+      "transcript": "[ˈævərɪdʒ]",
+      "definition": "typical and ordinary, not special in any way",
+      "distractorLetters": "s i n",
+      "audio": "audio/en/b1/unit_ted_godin/w12.mp3"
+    },
+    {
+      "id": "w13",
+      "target": "status symbol",
+      "ru": "символ статуса",
+      "transcript": "[ˈsteɪtəs ˌsɪmbəl]",
+      "definition": "a thing people own to show that they are rich or important",
+      "distractorLetters": "d r i",
+      "audio": "audio/en/b1/unit_ted_godin/w13.mp3"
+    },
+    {
+      "id": "w14",
+      "target": "pooh-pooh",
+      "ru": "пренебрежительно отмахиваться",
+      "transcript": "[ˌpuːˈpuː]",
+      "definition": "to say that an idea or thing is silly or not important",
+      "distractorLetters": "t n l",
+      "audio": "audio/en/b1/unit_ted_godin/w14.mp3"
+    },
+    {
+      "id": "w15",
+      "target": "obsessed",
+      "ru": "одержимый",
+      "transcript": "[əbˈsest]",
+      "definition": "thinking about something all the time because you love it so much",
+      "distractorLetters": "k i t",
+      "audio": "audio/en/b1/unit_ted_godin/w15.mp3"
+    },
+    {
+      "id": "w16",
+      "target": "otaku",
+      "ru": "отаку, одержимый фанат",
+      "transcript": "[əʊˈtɑːkuː]",
+      "definition": "a strong, obsessive interest in something, or a person who has it",
+      "distractorLetters": "m d r",
+      "audio": "audio/en/b1/unit_ted_godin/w16.mp3"
+    },
+    {
+      "id": "w17",
+      "target": "laggard",
+      "ru": "отстающий",
+      "transcript": "[ˈlæɡəd]",
+      "definition": "a person who is very slow to accept new things",
+      "distractorLetters": "k s u",
+      "audio": "audio/en/b1/unit_ted_godin/w17.mp3"
+    },
+    {
+      "id": "w18",
+      "target": "constituency",
+      "ru": "круг сторонников, своя аудитория",
+      "transcript": "[kənˈstɪtʃuənsi]",
+      "definition": "a group of people who support or are interested in something",
+      "distractorLetters": "m r k",
+      "audio": "audio/en/b1/unit_ted_godin/w18.mp3"
+    },
+    {
+      "id": "w19",
+      "target": "keynote",
+      "ru": "ключевое выступление",
+      "transcript": "[ˈkiːnəʊt]",
+      "definition": "the most important speech at a conference or event",
+      "distractorLetters": "a d s",
+      "audio": "audio/en/b1/unit_ted_godin/w19.mp3"
+    },
+    {
+      "id": "w20",
+      "target": "outrageous",
+      "ru": "возмутительный, эпатажный",
+      "transcript": "[aʊtˈreɪdʒəs]",
+      "definition": "very shocking, unusual and surprising",
+      "distractorLetters": "m k i",
+      "audio": "audio/en/b1/unit_ted_godin/w20.mp3"
+    },
+    {
+      "id": "w21",
+      "target": "scale",
+      "ru": "масштаб",
+      "transcript": "[skeɪl]",
+      "definition": "the size of something, especially when it is very large",
+      "distractorLetters": "m n r",
+      "audio": "audio/en/b1/unit_ted_godin/w21.mp3"
+    },
+    {
+      "id": "w22",
+      "target": "fringe",
+      "ru": "край, периферия",
+      "transcript": "[frɪndʒ]",
+      "definition": "the outer edge of a group or area, far from the mainstream",
+      "distractorLetters": "d t m",
+      "audio": "audio/en/b1/unit_ted_godin/w22.mp3"
+    },
+    {
+      "id": "w23",
+      "target": "triple",
+      "ru": "утроить(ся)",
+      "transcript": "[ˈtrɪpəl]",
+      "definition": "to become three times bigger",
+      "distractorLetters": "n k o",
+      "audio": "audio/en/b1/unit_ted_godin/w23.mp3"
+    },
+    {
+      "id": "w24",
+      "target": "reinvent",
+      "ru": "переосмыслить, изобрести заново",
+      "transcript": "[ˌriːɪnˈvent]",
+      "definition": "to change something so much that it seems completely new",
+      "distractorLetters": "s o u",
+      "audio": "audio/en/b1/unit_ted_godin/w24.mp3"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "No one bought sliced bread for fifteen years.",
+      "ru": "Пятнадцать лет никто не покупал нарезанный хлеб.",
+      "distractorWords": [
+        "sold",
+        "ten"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s1.mp3"
+    },
+    {
+      "id": "s2",
+      "target": "People who can spread ideas win.",
+      "ru": "Побеждают те, кто умеет распространять идеи.",
+      "distractorWords": [
+        "lose",
+        "sell"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s2.mp3"
+    },
+    {
+      "id": "s3",
+      "target": "You buy ads and interrupt people.",
+      "ru": "Вы покупаете рекламу и прерываете людей.",
+      "distractorWords": [
+        "listen",
+        "sells"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s3.mp3"
+    },
+    {
+      "id": "s4",
+      "target": "Consumers don't care about you at all.",
+      "ru": "Потребителям до вас нет никакого дела.",
+      "distractorWords": [
+        "doesn't",
+        "never"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s4.mp3"
+    },
+    {
+      "id": "s5",
+      "target": "They have too many choices and too little time.",
+      "ru": "У них слишком много выбора и слишком мало времени.",
+      "distractorWords": [
+        "few",
+        "much"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s5.mp3"
+    },
+    {
+      "id": "s6",
+      "target": "Cows are invisible, and cows are boring.",
+      "ru": "Коровы незаметны, и коровы скучны.",
+      "distractorWords": [
+        "purple",
+        "exciting"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s6.mp3"
+    },
+    {
+      "id": "s7",
+      "target": "Remarkable means worth making a remark about.",
+      "ru": "«Remarkable» значит «достойный того, чтобы о нём сказали».",
+      "distractorWords": [
+        "nothing",
+        "doing"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s7.mp3"
+    },
+    {
+      "id": "s8",
+      "target": "The only thing they have in common is that they are different.",
+      "ru": "Единственное, что у них общего, — то, что они разные.",
+      "distractorWords": [
+        "same",
+        "similar"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s8.mp3"
+    },
+    {
+      "id": "s9",
+      "target": "We are all in the fashion business now.",
+      "ru": "Теперь мы все в модном бизнесе.",
+      "distractorWords": [
+        "food",
+        "never"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s9.mp3"
+    },
+    {
+      "id": "s10",
+      "target": "Market to the people who care.",
+      "ru": "Продавайте тем, кому не всё равно.",
+      "distractorWords": [
+        "ignore",
+        "everybody"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s10.mp3"
+    },
+    {
+      "id": "s11",
+      "target": "Make it easy for them to tell their friends.",
+      "ru": "Сделайте так, чтобы им было легко рассказать друзьям.",
+      "distractorWords": [
+        "hard",
+        "enemies"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s11.mp3"
+    },
+    {
+      "id": "s12",
+      "target": "The riskiest thing you can do now is be safe.",
+      "ru": "Самое рискованное, что можно сделать сейчас, — играть безопасно.",
+      "distractorWords": [
+        "safest",
+        "brave"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s12.mp3"
+    },
+    {
+      "id": "s13",
+      "target": "Very good is boring.",
+      "ru": "«Очень хорошо» — это скучно.",
+      "distractorWords": [
+        "exciting",
+        "bad"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s13.mp3"
+    },
+    {
+      "id": "s14",
+      "target": "Sales tripled without any advertising.",
+      "ru": "Продажи утроились без всякой рекламы.",
+      "distractorWords": [
+        "doubled",
+        "with"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s14.mp3"
+    },
+    {
+      "id": "s15",
+      "target": "Figure out who really cares.",
+      "ru": "Поймите, кому это действительно важно.",
+      "distractorWords": [
+        "never",
+        "forget"
+      ],
+      "audio": "audio/en/b1/unit_ted_godin/s15.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why did nobody buy sliced bread at first?",
+      "ru": "Почему поначалу никто не покупал нарезанный хлеб?",
+      "answer": "Nobody knew about it until Wonder spread the idea",
+      "options": [
+        "It was too expensive",
+        "Nobody knew about it until Wonder spread the idea",
+        "The patent was stolen",
+        "The bread tasted bad"
+      ],
+      "ref": "t1",
+      "audio": "audio/en/b1/unit_ted_godin/q1.mp3"
+    },
+    {
+      "id": "q2",
+      "question": "According to Godin, who wins in our century?",
+      "ru": "Кто, по Годину, побеждает в наш век?",
+      "answer": "People who can spread ideas",
+      "options": [
+        "People with the best patents",
+        "People with the biggest factories",
+        "People who can spread ideas",
+        "People who never take risks"
+      ],
+      "ref": "t2",
+      "audio": "audio/en/b1/unit_ted_godin/q2.mp3"
+    },
+    {
+      "id": "q3",
+      "question": "How does the TV-industrial complex work?",
+      "ru": "Как работает «телевизионно-промышленный комплекс»?",
+      "answer": "Ads interrupt people, and the profit buys more ads",
+      "options": [
+        "Ads interrupt people, and the profit buys more ads",
+        "Fans tell their friends about a product",
+        "Shops sell only on their website",
+        "Companies stop advertising"
+      ],
+      "ref": "t3",
+      "audio": "audio/en/b1/unit_ted_godin/q3.mp3"
+    },
+    {
+      "id": "q4",
+      "question": "Why did Godin ignore the 100-million-dollar campaign?",
+      "ru": "Почему Годин проигнорировал кампанию за 100 миллионов?",
+      "answer": "He doesn't have a pain reliever problem",
+      "options": [
+        "He never watches TV",
+        "He doesn't have a pain reliever problem",
+        "The ads were in Japanese",
+        "He was too sick to notice"
+      ],
+      "ref": "t4",
+      "audio": "audio/en/b1/unit_ted_godin/q4.mp3"
+    },
+    {
+      "id": "q5",
+      "question": "Why do people ignore most ideas?",
+      "ru": "Почему люди игнорируют большинство идей?",
+      "answer": "They have too many choices and too little time",
+      "options": [
+        "They don't like new things",
+        "They are too busy watching TV",
+        "They have too many choices and too little time",
+        "They can't afford anything"
+      ],
+      "ref": "t5",
+      "audio": "audio/en/b1/unit_ted_godin/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "question": "What does “remarkable” really mean?",
+      "ru": "Что на самом деле значит «remarkable»?",
+      "answer": "Worth making a remark about",
+      "options": [
+        "Very expensive",
+        "Worth making a remark about",
+        "Very good",
+        "Easy to remember"
+      ],
+      "ref": "t6",
+      "audio": "audio/en/b1/unit_ted_godin/q6.mp3"
+    },
+    {
+      "id": "q7",
+      "question": "What do the two successful shops have in common?",
+      "ru": "Что общего у двух успешных магазинов?",
+      "answer": "They are different",
+      "options": [
+        "They are both cheap",
+        "They both use blue boxes",
+        "They are different",
+        "They both advertise on TV"
+      ],
+      "ref": "t7",
+      "audio": "audio/en/b1/unit_ted_godin/q7.mp3"
+    },
+    {
+      "id": "q8",
+      "question": "How did Lionel Poilâne's bread become famous?",
+      "ru": "Как хлеб Лионеля Пуалана стал знаменитым?",
+      "answer": "It spread from one person to another",
+      "options": [
+        "Through big TV campaigns",
+        "It spread from one person to another",
+        "It was the cheapest in Paris",
+        "It looked like normal French bread"
+      ],
+      "ref": "t8",
+      "audio": "audio/en/b1/unit_ted_godin/q8.mp3"
+    },
+    {
+      "id": "q9",
+      "question": "Who should you market your idea to?",
+      "ru": "Кому стоит продвигать свою идею?",
+      "answer": "People who are obsessed and really care",
+      "options": [
+        "Average people in the middle",
+        "People who are obsessed and really care",
+        "Laggards",
+        "Everybody at the same time"
+      ],
+      "ref": "t9",
+      "audio": "audio/en/b1/unit_ted_godin/q9.mp3"
+    },
+    {
+      "id": "q10",
+      "question": "Why are there many kinds of hot sauce but few kinds of mustard?",
+      "ru": "Почему острых соусов много, а горчицы мало?",
+      "answer": "Nobody is obsessed with mustard",
+      "options": [
+        "Mustard is hard to make",
+        "Mustard is too expensive",
+        "Nobody is obsessed with mustard",
+        "Hot sauce is healthier"
+      ],
+      "ref": "t10",
+      "audio": "audio/en/b1/unit_ted_godin/q10.mp3"
+    },
+    {
+      "id": "q11",
+      "question": "What is the riskiest thing you can do now?",
+      "ru": "Что сейчас самое рискованное?",
+      "answer": "Be safe",
+      "options": [
+        "Be at the fringes",
+        "Be safe",
+        "Be remarkable",
+        "Spend money on design"
+      ],
+      "ref": "t12",
+      "audio": "audio/en/b1/unit_ted_godin/q11.mp3"
+    },
+    {
+      "id": "q12",
+      "question": "Why did Godin's record album fail?",
+      "ru": "Почему провалился альбом Година?",
+      "answer": "He sold it to people who don't like new music",
+      "options": [
+        "The music was bad",
+        "He sold it to people who don't like new music",
+        "Nobody had the right stereo",
+        "It was too cheap"
+      ],
+      "ref": "t14",
+      "audio": "audio/en/b1/unit_ted_godin/q12.mp3"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p1",
+      "target": "get your idea to spread",
+      "ru": "сделать так, чтобы ваша идея распространилась",
+      "definition": "to make other people pass your idea on, so more and more people learn about it",
+      "usage": "Конструкция get + объект + to do = «добиться, чтобы что-то сделало…». Годин строит на ней весь доклад. Подходит для бизнеса, проектов, личных инициатив. Похожие: get people to listen, get the team to agree.",
+      "examples": [
+        {
+          "target": "We need to get our idea to spread without a big budget.",
+          "ru": "Нужно, чтобы наша идея разошлась без большого бюджета."
+        },
+        {
+          "target": "How did you get your boss to agree?",
+          "ru": "Как ты уговорил начальника согласиться?"
+        }
+      ],
+      "quote": "It's about can you get your idea to spread, or not.",
+      "ref": "t2",
+      "audio": "audio/en/b1/unit_ted_godin/p1.mp3"
+    },
+    {
+      "id": "p2",
+      "target": "a century of idea diffusion",
+      "ru": "век распространения идей",
+      "definition": "a time when the most important thing is how ideas spread from person to person",
+      "usage": "Diffusion — книжное, научное слово (из социологии и физики). Уместно в докладах, статьях, эссе: diffusion of innovations, knowledge diffusion. В разговоре проще сказать spreading.",
+      "examples": [
+        {
+          "target": "The diffusion of new technology is faster than ever.",
+          "ru": "Новые технологии распространяются быстрее, чем когда-либо."
+        }
+      ],
+      "quote": "What we are living in is a century of idea diffusion.",
+      "ref": "t2",
+      "audio": "audio/en/b1/unit_ted_godin/p2.mp3"
+    },
+    {
+      "id": "p3",
+      "target": "the easiest way to keep score",
+      "ru": "самый простой способ вести счёт (измерять успех)",
+      "definition": "the simplest way to measure who is winning or how well something is going",
+      "usage": "Keep score — буквально «вести счёт» в игре, переносно — измерять успех или «считать, кто кому сколько сделал». Нейтрально-разговорное. Осторожно: в отношениях keep score звучит негативно («вести счёт обидам»).",
+      "examples": [
+        {
+          "target": "In sales, revenue is the easiest way to keep score.",
+          "ru": "В продажах выручка — самый простой способ измерить успех."
+        },
+        {
+          "target": "Good friends don't keep score.",
+          "ru": "Настоящие друзья не считаются, кто кому что сделал."
+        }
+      ],
+      "quote": "It's the easiest sort of way to keep score.",
+      "ref": "t2",
+      "audio": "audio/en/b1/unit_ted_godin/p3.mp3"
+    },
+    {
+      "id": "p4",
+      "target": "the TV-industrial complex",
+      "ru": "«телевизионно-промышленный комплекс»",
+      "definition": "Godin's name for the old cycle: buy ads, interrupt people, sell more, buy more ads",
+      "usage": "Игра слов на military-industrial complex («военно-промышленный комплекс»). Модель X-industrial complex используют иронично, чтобы назвать самоподдерживающуюся систему с деньгами и интересами: the wellness-industrial complex, the prison-industrial complex. Публицистический стиль.",
+      "examples": [
+        {
+          "target": "Some critics talk about the wedding-industrial complex.",
+          "ru": "Некоторые критики говорят о «свадебно-промышленном комплексе»."
+        }
+      ],
+      "quote": "I call it the \"TV-industrial complex.\"",
+      "ref": "t3",
+      "audio": "audio/en/b1/unit_ted_godin/p4.mp3"
+    },
+    {
+      "id": "p5",
+      "target": "it goes around and around",
+      "ru": "и так по кругу",
+      "definition": "the same process repeats again and again in a cycle",
+      "usage": "Разговорная фраза, когда описываете замкнутый цикл или бесконечный спор. Варианты: round and round (брит.), it's a vicious circle — «порочный круг», если цикл плохой.",
+      "examples": [
+        {
+          "target": "We argue, we make up, we argue again — it goes around and around.",
+          "ru": "Ссоримся, миримся, снова ссоримся — и так по кругу."
+        }
+      ],
+      "quote": "And it goes around and around and around.",
+      "ref": "t3",
+      "audio": "audio/en/b1/unit_ted_godin/p5.mp3"
+    },
+    {
+      "id": "p6",
+      "target": "grab someone by the throat",
+      "ru": "схватить кого-то за горло (силой заставить слушать)",
+      "definition": "to force someone to pay attention to you in an aggressive way",
+      "usage": "Образное выражение для агрессивного, навязчивого подхода. В маркетинге и журналистике: a headline that grabs you by the throat — «заголовок, который хватает за горло». Не путать с буквальным смыслом.",
+      "examples": [
+        {
+          "target": "Good writing grabs the reader by the throat from the first line.",
+          "ru": "Хороший текст хватает читателя за горло с первой строки."
+        }
+      ],
+      "quote": "Or grab that person by the throat.",
+      "ref": "t3",
+      "audio": "audio/en/b1/unit_ted_godin/p6.mp3"
+    },
+    {
+      "id": "p7",
+      "target": "poster child",
+      "ru": "наглядный пример, «лицо» явления",
+      "definition": "a person or thing that is a typical example of something, good or bad",
+      "usage": "Изначально — ребёнок на плакате благотворительной кампании. Сейчас: самый яркий пример чего-либо, часто с иронией: the poster child for bad management. Нейтрально-разговорное, частое в СМИ.",
+      "examples": [
+        {
+          "target": "This project became the poster child for agile development.",
+          "ru": "Этот проект стал образцовым примером гибкой разработки."
+        },
+        {
+          "target": "He's the poster child for working too much.",
+          "ru": "Он — живой пример трудоголизма."
+        }
+      ],
+      "quote": "The product in the blue box in the center is my poster child.",
+      "ref": "t4",
+      "audio": "audio/en/b1/unit_ted_godin/p7.mp3"
+    },
+    {
+      "id": "p8",
+      "target": "I don't have a … problem",
+      "ru": "у меня нет проблемы с … (мне это не нужно)",
+      "definition": "a way of saying that you don't need a solution, so you won't pay attention to the offer",
+      "usage": "Годин использует шутливую модель: «I don't have a pain reliever problem» — «мне не нужно решать вопрос с обезболивающим». Полезно в переговорах и маркетинге: продукт должен решать проблему, которая у клиента реально есть. Ср.: That's not my problem — «это не моя проблема» (грубее).",
+      "examples": [
+        {
+          "target": "Our clients don't have a storage problem; they have a search problem.",
+          "ru": "У наших клиентов проблема не с хранением, а с поиском."
+        }
+      ],
+      "quote": "I ignored every message because I don't have a pain reliever problem.",
+      "ref": "t4",
+      "audio": "audio/en/b1/unit_ted_godin/p8.mp3"
+    },
+    {
+      "id": "p9",
+      "target": "the world revolves around me",
+      "ru": "мир вращается вокруг меня",
+      "definition": "a person thinks only about themselves and their own needs",
+      "usage": "Обычно звучит как упрёк: He thinks the world revolves around him — «он считает себя центром вселенной». Годин переворачивает фразу: так думает любой ваш клиент, и это нормально — говорите о нём, а не о себе.",
+      "examples": [
+        {
+          "target": "The world doesn't revolve around you, you know.",
+          "ru": "Знаешь, мир не вращается вокруг тебя."
+        }
+      ],
+      "quote": "\"The world revolves around me.\"",
+      "ref": "t5",
+      "audio": "audio/en/b1/unit_ted_godin/p9.mp3"
+    },
+    {
+      "id": "p10",
+      "target": "too many choices and too little time",
+      "ru": "слишком много выбора и слишком мало времени",
+      "definition": "people have so many options and so little free time that they ignore most of them",
+      "usage": "Обратите внимание на грамматику: too many + исчисляемые (choices), too little + неисчисляемые (time). Не путайте: too much time, too few choices. Фраза удобна, чтобы объяснить, почему люди не замечают ваш продукт.",
+      "examples": [
+        {
+          "target": "We have too many meetings and too little time to work.",
+          "ru": "У нас слишком много встреч и слишком мало времени на работу."
+        }
+      ],
+      "quote": "In a world where we have too many choices and too little time…",
+      "ref": "t5",
+      "audio": "audio/en/b1/unit_ted_godin/p10.mp3"
+    },
+    {
+      "id": "p11",
+      "target": "worth making a remark about",
+      "ru": "достойный того, чтобы о нём сказали",
+      "definition": "interesting enough that people want to talk about it — the real meaning of “remarkable”",
+      "usage": "Ключ к докладу: remarkable = remark (замечание) + able. Конструкция worth + -ing: worth seeing, worth talking about, worth a try. После worth — герундий, а не to-инфинитив (не worth to see).",
+      "examples": [
+        {
+          "target": "This café is worth visiting just for the coffee.",
+          "ru": "В это кафе стоит зайти ради одного только кофе."
+        },
+        {
+          "target": "Is the film worth watching?",
+          "ru": "Фильм стоит посмотреть?"
+        }
+      ],
+      "quote": "It also means \"worth making a remark about.\"",
+      "ref": "t6",
+      "audio": "audio/en/b1/unit_ted_godin/p11.mp3"
+    },
+    {
+      "id": "p12",
+      "target": "the only thing they have in common is that they don't have anything in common",
+      "ru": "единственное, что у них общего, — то, что у них нет ничего общего",
+      "definition": "two things are completely different, and that difference is exactly why both succeed",
+      "usage": "Игра слов с have something in common — «иметь что-то общее». Полезная модель: We have a lot in common / nothing in common / one thing in common. Шутливая форма из доклада хороша для выступлений и эссе.",
+      "examples": [
+        {
+          "target": "My brother and I have nothing in common except our love of football.",
+          "ru": "У нас с братом нет ничего общего, кроме любви к футболу."
+        }
+      ],
+      "quote": "The only thing they have in common is that they don't have anything in common.",
+      "ref": "t7",
+      "audio": "audio/en/b1/unit_ted_godin/p12.mp3"
+    },
+    {
+      "id": "p13",
+      "target": "no matter what we do for a living",
+      "ru": "чем бы мы ни зарабатывали на жизнь",
+      "definition": "whatever our job is",
+      "usage": "Do for a living = «работать кем-то, зарабатывать чем-то». Вопрос What do you do for a living? — вежливый способ спросить о профессии. No matter what/who/where = «неважно что/кто/где», «чем бы ни…».",
+      "examples": [
+        {
+          "target": "What do you do for a living? — I'm a web developer.",
+          "ru": "Чем вы занимаетесь? — Я веб-разработчик."
+        },
+        {
+          "target": "No matter where you live, the rule is the same.",
+          "ru": "Где бы вы ни жили, правило одно."
+        }
+      ],
+      "quote": "We're now in the fashion business, no matter what we do for a living.",
+      "ref": "t7",
+      "audio": "audio/en/b1/unit_ted_godin/p13.mp3"
+    },
+    {
+      "id": "p14",
+      "target": "pooh-pooh something",
+      "ru": "пренебрежительно отмахиваться от чего-то",
+      "definition": "to say that an idea, plan or thing is silly or not worth thinking about",
+      "usage": "Разговорное, немного шутливое слово. Используется про идеи, предложения, опасения: they pooh-poohed the idea. Нейтральные синонимы: dismiss, wave aside, brush off.",
+      "examples": [
+        {
+          "target": "Everyone pooh-poohed his plan, but it worked.",
+          "ru": "Все отмахивались от его плана, а он сработал."
+        }
+      ],
+      "quote": "When Lionel started his bakery, the French pooh-pooh-ed it.",
+      "ref": "t8",
+      "audio": "audio/en/b1/unit_ted_godin/p14.mp3"
+    },
+    {
+      "id": "p15",
+      "target": "smooth out the edges; go for the center",
+      "ru": "сгладить углы, целиться в середину",
+      "definition": "make a product so ordinary that it doesn't upset anyone, and sell it to the biggest, average group",
+      "usage": "Годин описывает так старую стратегию массового рынка. Go for something = «нацелиться на, выбрать». Smooth out — «сгладить» (проблемы, различия, неровности). Удобно в бизнес-разговоре о позиционировании.",
+      "examples": [
+        {
+          "target": "Let's go for the younger audience this time.",
+          "ru": "В этот раз давайте нацелимся на более молодую аудиторию."
+        },
+        {
+          "target": "We need to smooth out a few problems before the launch.",
+          "ru": "Перед запуском нужно сгладить пару проблем."
+        }
+      ],
+      "quote": "Smooth out the edges; go for the center; that's the big market.",
+      "ref": "t9",
+      "audio": "audio/en/b1/unit_ted_godin/p15.mp3"
+    },
+    {
+      "id": "p16",
+      "target": "God forbid",
+      "ru": "не дай бог, упаси боже",
+      "definition": "used to say that you hope something bad will not happen; also used ironically",
+      "usage": "Разговорное. Серьёзно: God forbid anything happens to the kids. Иронично, как у Година: «and, God forbid, the laggards» — «и уж тем более, упаси боже, отстающих». В официальном тексте лучше избегать.",
+      "examples": [
+        {
+          "target": "Take an umbrella, in case, God forbid, it rains.",
+          "ru": "Возьми зонт, на случай если, не дай бог, пойдёт дождь."
+        }
+      ],
+      "quote": "They would ignore the geeks, and God forbid, the laggards.",
+      "ref": "t9",
+      "audio": "audio/en/b1/unit_ted_godin/p16.mp3"
+    },
+    {
+      "id": "p17",
+      "target": "they're really good at ignoring you",
+      "ru": "они прекрасно умеют вас игнорировать",
+      "definition": "the average audience has learned to pay no attention to advertising",
+      "usage": "Модель be good at + -ing (быть мастером в чём-то) с иронией: «хороши» в том, что вам невыгодно. Ср.: He's really good at forgetting my birthday. После at — герундий.",
+      "examples": [
+        {
+          "target": "Teenagers are really good at not hearing their parents.",
+          "ru": "Подростки отлично умеют не слышать родителей."
+        }
+      ],
+      "quote": "Because they're really good at ignoring you.",
+      "ref": "t9",
+      "audio": "audio/en/b1/unit_ted_godin/p17.mp3"
+    },
+    {
+      "id": "p18",
+      "target": "make it easy for them to tell their friends",
+      "ru": "сделайте так, чтобы им было легко рассказать друзьям",
+      "definition": "remove anything that stops your fans from sharing your idea with others",
+      "usage": "Модель make it easy/hard for someone to do something — очень частая в бизнесе и UX: make it easy for customers to pay, make it hard to cancel. Слово it здесь обязательно.",
+      "examples": [
+        {
+          "target": "Make it easy for users to share the link.",
+          "ru": "Сделайте так, чтобы пользователям было легко поделиться ссылкой."
+        }
+      ],
+      "quote": "Talk to them and make it easy for them to tell their friends.",
+      "ref": "t10",
+      "audio": "audio/en/b1/unit_ted_godin/p18.mp3"
+    },
+    {
+      "id": "p19",
+      "target": "otaku",
+      "ru": "отаку — одержимая страсть к чему-то",
+      "definition": "a Japanese word for an obsessive interest in something, so strong that people go out of their way for it",
+      "usage": "В английском otaku обычно значит фанат аниме и манги. Годин использует слово шире: группа людей, одержимых темой (hot sauce otaku). Ближайшие английские слова: geek, buff (a film buff), enthusiast, nerd.",
+      "examples": [
+        {
+          "target": "He's a real coffee geek — he roasts his own beans.",
+          "ru": "Он настоящий кофейный фанат — сам обжаривает зёрна."
+        }
+      ],
+      "quote": "There's a hot sauce otaku, but there's no mustard otaku.",
+      "ref": "t10",
+      "audio": "audio/en/b1/unit_ted_godin/p19.mp3"
+    },
+    {
+      "id": "p20",
+      "target": "slap a new ad on the product",
+      "ru": "наспех прилепить новую рекламу к продукту",
+      "definition": "to change only the advertising quickly and carelessly, instead of improving the product",
+      "usage": "Slap something on — «шлёпнуть, налепить» небрежно и быстро: slap a sticker on, slap a new name on. Подчёркивает поверхностность изменения. Разговорное.",
+      "examples": [
+        {
+          "target": "They just slapped a new logo on the old app.",
+          "ru": "Они просто налепили новый логотип на старое приложение."
+        }
+      ],
+      "quote": "They didn't just slap a new ad on the product.",
+      "ref": "t11",
+      "audio": "audio/en/b1/unit_ted_godin/p20.mp3"
+    },
+    {
+      "id": "p21",
+      "target": "figure out what people really want and give it to them",
+      "ru": "понять, чего люди на самом деле хотят, и дать им это",
+      "definition": "find out people's real needs and build what satisfies them",
+      "usage": "Figure out = «разобраться, понять, вычислить» (разговорное, очень частое). В деловом тексте: work out, determine, find out. Годин повторяет figure out много раз: figure out how to spread, figure out who cares.",
+      "examples": [
+        {
+          "target": "I can't figure out how this feature works.",
+          "ru": "Не могу понять, как работает эта функция."
+        }
+      ],
+      "quote": "What you have to do is figure out what people really want and give it to them.",
+      "ref": "t11",
+      "audio": "audio/en/b1/unit_ted_godin/p21.mp3"
+    },
+    {
+      "id": "p22",
+      "target": "design is free when you get to scale",
+      "ru": "дизайн становится бесплатным, когда выходишь на масштаб",
+      "definition": "when you make a lot of products, the cost of good design is tiny for each one",
+      "usage": "Get to scale / at scale — деловой жаргон: «при больших объёмах, при массовом производстве». Часто в IT: work at scale, scale up. Мысль: экономить на дизайне при массовом продукте бессмысленно.",
+      "examples": [
+        {
+          "target": "This solution works for ten users, but not at scale.",
+          "ru": "Это решение работает для десяти пользователей, но не при большом масштабе."
+        }
+      ],
+      "quote": "Design is free when you get to scale.",
+      "ref": "t12",
+      "audio": "audio/en/b1/unit_ted_godin/p22.mp3"
+    },
+    {
+      "id": "p23",
+      "target": "more often than not",
+      "ru": "чаще всего, как правило",
+      "definition": "usually; in more than half of the cases",
+      "usage": "Нейтральное выражение, подходит и в речи, и в письме. Синонимы: usually, as a rule, in most cases. Ставится в начале или в середине предложения.",
+      "examples": [
+        {
+          "target": "More often than not, the simplest answer is the right one.",
+          "ru": "Как правило, самый простой ответ — правильный."
+        }
+      ],
+      "quote": "…more often than not figure out how to put design to work for them.",
+      "ref": "t12",
+      "audio": "audio/en/b1/unit_ted_godin/p23.mp3"
+    },
+    {
+      "id": "p24",
+      "target": "the riskiest thing you can do now is be safe",
+      "ru": "самое рискованное сейчас — играть безопасно",
+      "definition": "playing it safe and being average is now more dangerous than trying something bold",
+      "usage": "Парадокс — главный тезис доклада. Обратите внимание: после is может стоять голый инфинитив (is be safe) — так говорят в разговорной речи; в письменной форме: is to be safe. Близкое выражение: play it safe — «перестраховываться».",
+      "examples": [
+        {
+          "target": "Don't play it safe with your career.",
+          "ru": "Не перестраховывайся в карьере."
+        }
+      ],
+      "quote": "The riskiest thing you can do now is be safe.",
+      "ref": "t12",
+      "audio": "audio/en/b1/unit_ted_godin/p24.mp3"
+    },
+    {
+      "id": "p25",
+      "target": "be at the fringes",
+      "ru": "быть на периферии, на краю",
+      "definition": "to be far from the average or mainstream, doing something unusual",
+      "usage": "Fringe — край, бахрома; переносно — то, что далеко от мейнстрима: fringe ideas, fringe groups (иногда с негативом: «маргинальный»). Годин придаёт слову позитивный смысл: на краю — значит заметный.",
+      "examples": [
+        {
+          "target": "Many great ideas start at the fringes.",
+          "ru": "Многие великие идеи рождаются на периферии."
+        }
+      ],
+      "quote": "The safe thing to do now is to be at the fringes, be remarkable.",
+      "ref": "t12",
+      "audio": "audio/en/b1/unit_ted_godin/p25.mp3"
+    },
+    {
+      "id": "p26",
+      "target": "very good is boring",
+      "ru": "«очень хорошо» — это скучно",
+      "definition": "a product that is only very good is average, so nobody notices or talks about it",
+      "usage": "Провокационная формулировка для выступлений. Ср. со знаменитым good is the enemy of great — «хорошее — враг великого». Прилагательное в роли подлежащего (very good is…) — приём, типичный для афоризмов.",
+      "examples": [
+        {
+          "target": "Good enough is not good enough anymore.",
+          "ru": "«Достаточно хорошо» больше недостаточно."
+        }
+      ],
+      "quote": "Very good is boring. Very good is average.",
+      "ref": "t12",
+      "audio": "audio/en/b1/unit_ted_godin/p26.mp3"
+    },
+    {
+      "id": "p27",
+      "target": "raise their hand",
+      "ru": "поднять руку (вызваться, проявить интерес)",
+      "definition": "to show that you are interested or want to take part",
+      "usage": "Буквально — поднять руку, переносно — вызваться, сказать «мне это нужно». В маркетинге: найти тех, кто сам «поднимает руку», т.е. проявляет интерес. Ср.: volunteer, opt in.",
+      "examples": [
+        {
+          "target": "Who wants to raise their hand and lead this project?",
+          "ru": "Кто хочет вызваться и возглавить этот проект?"
+        }
+      ],
+      "quote": "Who is going to raise their hand and say, \"I want to hear what you're doing next\"",
+      "ref": "t14",
+      "audio": "audio/en/b1/unit_ted_godin/p27.mp3"
+    },
+    {
+      "id": "p28",
+      "target": "in the middle of nowhere",
+      "ru": "у чёрта на куличках, в глуши",
+      "definition": "in a place that is very far from towns and people",
+      "usage": "Очень частое разговорное выражение. Годин шутит: «if that's nowhere, it's in the middle of it» — «если это глушь, то город в самом её центре». Близкое: off the beaten track.",
+      "examples": [
+        {
+          "target": "Our car broke down in the middle of nowhere.",
+          "ru": "Наша машина сломалась посреди глуши."
+        }
+      ],
+      "quote": "As you can see, if that's nowhere, it's in the middle of it.",
+      "ref": "t14",
+      "audio": "audio/en/b1/unit_ted_godin/p28.mp3"
+    }
+  ],
+  "colors": [
+    {
+      "color": "limeGreen",
+      "words": [
+        "bought",
+        "can",
+        "spread",
+        "win",
+        "buy",
+        "interrupt",
+        "don't",
+        "care",
+        "have",
+        "are",
+        "means",
+        "making",
+        "is",
+        "Market",
+        "Make",
+        "tell",
+        "do",
+        "be",
+        "tripled",
+        "Figure",
+        "out",
+        "cares"
+      ]
+    },
+    {
+      "color": "orangeRed",
+      "words": [
+        "No one",
+        "who",
+        "You",
+        "you",
+        "They",
+        "they",
+        "them",
+        "their",
+        "We",
+        "that",
+        "It",
+        "it"
+      ]
+    },
+    {
+      "color": "dodgerBlue",
+      "words": [
+        "sliced",
+        "fifteen",
+        "many",
+        "little",
+        "invisible",
+        "boring",
+        "Remarkable",
+        "remarkable",
+        "only",
+        "different",
+        "easy",
+        "riskiest",
+        "safe",
+        "good",
+        "Very",
+        "worth",
+        "any"
+      ]
+    },
+    {
+      "color": "gold",
+      "words": [
+        "for",
+        "and",
+        "too",
+        "a",
+        "about",
+        "at",
+        "all",
+        "The",
+        "the",
+        "in",
+        "to",
+        "without",
+        "is",
+        "of",
+        "that"
+      ]
+    },
+    {
+      "color": "chocolate",
+      "words": [
+        "now",
+        "really",
+        "all",
+        "Very",
+        "not"
+      ]
+    },
+    {
+      "color": "darkOrchid",
+      "words": [
+        "bread",
+        "years",
+        "People",
+        "people",
+        "ideas",
+        "ads",
+        "Consumers",
+        "choices",
+        "time",
+        "Cows",
+        "cows",
+        "remark",
+        "thing",
+        "common",
+        "fashion",
+        "business",
+        "friends",
+        "Sales",
+        "advertising"
+      ]
+    }
+  ]
+}
