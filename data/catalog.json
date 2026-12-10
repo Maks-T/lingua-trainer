@@ -127,6 +127,12 @@
               "name": "TED: Seth Godin — How to get your ideas to spread",
               "file": "data/units/en/b1/unit_ted_godin.json",
               "description": "Выступление Сета Година: фиолетовая корова, «remarkable», отаку и почему «очень хорошо» — это скучно. Подробный пересказ, словарь сложных фраз с объяснениями, видео-диктант."
+            },
+            {
+              "id": "en-b1-ted-cliatt-wayman",
+              "name": "TED: Linda Cliatt-Wayman — How to fix a broken school",
+              "file": "data/units/en/b1/unit_ted_cliatt_wayman.json",
+              "description": "Выступление Линды Клиатт-Уэйман: «Это не школа», три девиза директора — «If you're going to lead, lead», «So what? Now what?» и любовь к ученикам. Пересказ, словарь фраз с примерами, видео-диктант."
             }
           ]
         }
